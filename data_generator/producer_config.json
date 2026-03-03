@@ -1,0 +1,5 @@
+{
+  "bootstrap_server": "localhost:9092",
+  "topic_name": "fraud_transactions",
+  "interval_seconds": 1
+}

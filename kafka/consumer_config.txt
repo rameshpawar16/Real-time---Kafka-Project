@@ -1,0 +1,4 @@
+Bootstrap Server: localhost:9092
+Group ID: fraud_group
+Auto Offset Reset: earliest
+Deserializer: JSON

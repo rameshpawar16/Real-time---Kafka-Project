@@ -1,0 +1,25 @@
+Model Type: Random Forest Classifier
+
+Features:
+- amount (transaction value)
+- device_type (0=Desktop, 1=Mobile)
+- location (encoded)
+
+Target:
+- 0 = Not Fraud
+- 1 = Fraud
+
+Training Method:
+- Dummy dataset with 90% normal, 10% fraud
+- 80/20 train-test split
+
+Evaluation Metrics:
+- Precision
+- Recall
+- F1 Score
+- Accuracy
+
+Reason for Choosing Random Forest:
+- Handles non-linearity
+- Fast inference
+- Good performance on tabular data
